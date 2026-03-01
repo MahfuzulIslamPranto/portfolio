@@ -1,0 +1,23 @@
+.bd{
+    background-color: #000000;
+}
+.bds{
+    background-color: gray;
+    border-radius: 2px;
+}
+.btns{
+    background-color: #00FFFF;
+}
+.btns_color{
+    color: #00FFFF;
+}
+.sz{
+    height: 300px;
+}
+.btns_gray{
+    background-color: gray;
+    border: 0px;
+}
+.gray{
+    color: gray;
+}
